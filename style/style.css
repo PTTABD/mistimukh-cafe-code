@@ -1,26 +1,26 @@
-main{
+main {
     display: none;
 }
 
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    
+
 }
 
 
 /* shared Style */
 
-body{
+body {
     font-family: "Hind Siliguri", sans-serif;
     font-style: normal;
     background-color: #FFE5D9;
 }
 
 
-img{
+img {
     width: 100%;
     height: auto;
     display: block;
@@ -28,7 +28,7 @@ img{
 
 /*  */
 
-.container{
+.container {
     width: 90%;
     max-width: 1280px;
     margin: 0 auto;
@@ -38,7 +38,7 @@ img{
 
 /* primary Btn Style */
 
-.primary-btn{
+.primary-btn {
     position: relative;
     top: 0;
     background-color: #FD6E0A;
@@ -52,19 +52,19 @@ img{
 }
 
 
-.primary-btn:hover{
+.primary-btn:hover {
     top: -5px;
     scale: 105%;
 }
 
 
 
-.secondary-btn{
+.secondary-btn {
     position: relative;
     top: 0;
-    background-color: #ffffff;
+    background-color: transparent;
     padding: 10px 20px;
-    color: white;
+    color: #FD6E0A;
     font-size: 20px;
     border: 1px solid #FD6E0A;
     border-radius: 10px;
@@ -73,25 +73,26 @@ img{
 }
 
 
-.secondary-btn:hover{
+.secondary-btn:hover {
     top: -5px;
     scale: 105%;
 }
 
 
-.orange-color{
+.orange-color {
     color: #FD6E0A;
 }
 
 
 
-nav{
+nav {
     display: flex;
     justify-content: space-between;
     padding: 25px 0;
+    margin-bottom: 60px;
 }
 
-.logo{
+.logo {
     color: #181818;
     font-weight: bold;
     text-decoration: none;
@@ -101,7 +102,7 @@ nav{
 }
 
 
-.logo .fa-mug-hot{
+.logo .fa-mug-hot {
     color: #FD6E0A;
     font-size: 30px;
 }
@@ -113,26 +114,45 @@ ul {
     gap: 20px;
 }
 
-ul li a{
+ul li a {
     text-decoration: none;
     color: #181818;
     font-weight: 600;
 }
 
 
+/* header banner style */
+
+.banner-container {
+    display: flex;
+    align-items: center;
+}
+
+.banner-container div {
+    width: 50%;
+}
+
+
+.quick-access-btn{
+    width: 100% !important;
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+}
 
 @media screen and (max-width:576px) {
-    nav{
+    nav {
         flex-direction: column;
         padding: 14px 0;
         gap: 5px;
+        padding-bottom: 40px;
     }
 
-    nav .logo{
+    nav .logo {
         justify-content: center;
     }
 
-    .menu{
+    .menu {
         font-size: 14px;
         font-weight: 500;
         justify-content: space-between;
@@ -146,10 +166,29 @@ ul li a{
         font-weight: 700;
     }
 
-    .booking-btn{
-        display: flex;
+    
+    .secondary-btn{
+        padding: 12px 14px;
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+
+
+    .booking-btn {
+        display: none;
+        /* display: flex;
         justify-content: center;
-        text-decoration: none;
+        text-decoration: none; */
+    }
+
+
+    .banner-container {
+        flex-direction: column;
+    }
+
+    .banner-container div {
+        width: 100%;
     }
 
 }
