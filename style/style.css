@@ -125,6 +125,7 @@ ul li a{
     nav{
         flex-direction: column;
         padding: 14px 0;
+        gap: 5px;
     }
 
     nav .logo{
@@ -132,15 +133,23 @@ ul li a{
     }
 
     .menu{
-        font-size: 13px;
-        font-weight: 400;
+        font-size: 14px;
+        font-weight: 500;
         justify-content: space-between;
+        flex-wrap: wrap;
     }
 
 
     .primary-btn{
-        padding: 6px 8px;
+        padding: 12px 14px;
         font-size: 14px;
+        font-weight: 700;
+    }
+
+    .booking-btn{
+        display: flex;
+        justify-content: center;
+        text-decoration: none;
     }
 
 }
