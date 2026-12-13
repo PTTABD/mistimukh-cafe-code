@@ -16,7 +16,7 @@ main {
 body {
     font-family: "Hind Siliguri", sans-serif;
     font-style: normal;
-    background-color: #FFE5D9;
+    background-color: #FFF8F5;
 }
 
 
@@ -115,13 +115,49 @@ ul {
 }
 
 ul li a {
-    text-decoration: none;
     color: #181818;
     font-weight: 600;
+    text-decoration: none;
+    position: relative;
+}
+
+ul li a::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    content: " ";
+    width: 0%;
+    height: 3px;
+    background-color: #FD6E0A;
+    transition: .3s;
+}
+ul li a::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    content: " ";
+    width: 0%;
+    height: 3px;
+    background-color: #FD6E0A;
+    transition: .3s;
+}
+
+ul li a:hover::before {
+    width: 100%;
+}
+ul li a:hover::after {
+    width: 100%;
 }
 
 
 /* header banner style */
+
+.header-container {
+    background: url("../images/mistimukh-vertical.svg"), url("../images/header_bg.png");
+    background-repeat: no-repeat;
+    background-position: left center, right bottom;
+    height: 100vh;
+}
 
 .banner-container {
     display: flex;
@@ -133,7 +169,7 @@ ul li a {
 }
 
 
-.quick-access-btn{
+.quick-access-btn {
     width: 100% !important;
     display: flex;
     align-items: flex-start;
@@ -160,14 +196,14 @@ ul li a {
     }
 
 
-    .primary-btn{
+    .primary-btn {
         padding: 12px 14px;
         font-size: 14px;
         font-weight: 700;
     }
 
-    
-    .secondary-btn{
+
+    .secondary-btn {
         padding: 12px 14px;
         font-size: 14px;
         font-weight: 700;
@@ -185,10 +221,31 @@ ul li a {
 
     .banner-container {
         flex-direction: column;
+        justify-content: space-between;
+        gap: 20px;
     }
 
     .banner-container div {
         width: 100%;
+    }
+
+
+    .header-container {
+        background: url("../images/header_bg.png");
+        background-repeat: no-repeat;
+        background-position: right bottom;
+        background-size: 600px;
+    }
+
+    .banner-hero{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    .banner-hero img{
+        width: 80%;
     }
 
 }
